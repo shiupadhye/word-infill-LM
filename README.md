@@ -82,8 +82,11 @@ python score.py \
     --order     average
 ```
 
+
 ### How do bidirectional infill estimates compare to those from BERT?
 <img width="2700" height="2100" alt="correlations" src="https://github.com/user-attachments/assets/92495091-63f0-48dc-8784-4200454abac9" />
+
+Infill and BERT scores are strongly correlated, but BERT's conditionals don't come from a single joint distribution. The infill model's forward, backward and infill probabilities do, which is what makes measures like conditional PMI well-defined.
 
 ## Software
 Existing infill-trained GPT-2 models can be found on Huggingface:
