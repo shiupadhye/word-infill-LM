@@ -89,4 +89,6 @@ Trained on wikitext-v2: https://huggingface.co/shiupadhye/gpt2-small-infill-adap
 
 Trained on CANDOR (speech): https://huggingface.co/shiupadhye/gpt2-small-infill-adapted-candor
 
+Trained on wikitext-103 (text) + CANDOR (speech): 
+
 
